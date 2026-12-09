@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/scrape.js": {
+      "maxDuration": 15
+    },
+    "api/subtitle-provider.js": {
+      "maxDuration": 15
+    }
+  }
+}
